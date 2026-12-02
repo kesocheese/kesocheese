@@ -6,6 +6,6 @@
 
 <div align="center">
   
-${\color{#9500ff}\text{﹕　isaac　/　district .　　it/its}}$ 
-<br>${\color{#9500ff}\text{ᴗ　№1 allbetter fan.}}$ [i.](https://rentry.co/onehat)　[ii.](https://rentry.co/pt-byf)　[iii.](https://architect.atabook.org/)
+${\color{#9500ff}\text{﹕　issac　/　capri .　　it/its}}$ 
+<br>${\color{#9500ff}\text{ᴗ　№1 allbetter fan.}}$ [i.](https://rentry.co/dr-ryland)　[ii.](https://rentry.co/pt-byf)　[iii.](https://architect.atabook.org/)
 </br>
