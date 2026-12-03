@@ -5,7 +5,15 @@
 </div>
 
 <div align="center">
+<table>
+<tbody>
+<tr>
+<div align="center">
   
-${\color{#9500ff}\text{﹕　issac　/　capri .　　it/its}}$ 
+${\color{#9500ff}\text{﹕　issac　/　capri .　 　 it/its}}$ 
 <br>${\color{#9500ff}\text{ᴗ　№1 allbetter fan.}}$ [i.](https://rentry.co/dr-ryland)　[ii.](https://rentry.co/pt-byf)　[iii.](https://architect.atabook.org/)
 </br>
+
+</tr>
+</tbody>
+</table>
