@@ -1,20 +1,17 @@
-<div align="center">
+<img src="https://i.postimg.cc/y6JxYJQb/hugin-v2.png" width="355" height="480" align="right">
 
-![](https://komarev.com/ghpvc/?username=kesocheese&color=9500ff&amp&style=flat-square&label=TAKE+THE+RISK?)
-
-</div>
-
-<div align="center">
+<div>
 <table>
 <tbody>
 <tr>
-<td align="center">
+<td>
   
-${\color{#9500ff}\text{﹕　issac　/　capri .　　 it / its}}$ 
-<br>${\color{#9500ff}\text{ᴗ　№1 allbetter fan.}}$ [i.](https://rentry.co/dr-ryland)　[ii.](https://rentry.co/pt-byf)　[iii.](https://architect.atabook.org/)
-</br>
+${\color{#9500ff}\text{﹕　issac　/　nacker .　　 it its}}$ 
+<br> ${\color{#9500ff}\text{ᴗ　№1 allbetter fan.}}$ <sub> <img src="https://i.postimg.cc/HxqNMWQF/agender-star.png" width="18" height="18" align="justify"> <img src="https://i.postimg.cc/c4Nj4H1C/trans-star.png" width="18" height="18" align="justify"> <img src="https://i.postimg.cc/1tJkBzGn/verian-star.png" width="18" height="18" align="justify">  </sub> </br>
 
 </td>
 </tr>
 </tbody>
 </table>
+
+<img src="https://komarev.com/ghpvc/?username=kesocheese&color=9500ff&amp&style=flat-square&label=TAKE+THE+RISK?"> ${\color{#9500ff}\text{⸺}}$ [rentry](https://rentry.co/dr-ryland) ♤ [atabook](https://architect.atabook.org/) ♡ [pt bounds](https://rentry.co/pt-byf) 
