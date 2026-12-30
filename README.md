@@ -14,4 +14,4 @@ ${\color{#9500ff}\text{﹕　issac　/　nacker .　　 it its}}$
 </tbody>
 </table>
 
-<img src="https://komarev.com/ghpvc/?username=kesocheese&color=9500ff&amp&style=flat-square&label=TAKE+THE+RISK?"> ${\color{#9500ff}\text{⸺}}$ [rentry](https://rentry.co/dr-ryland) ♤ [atabook](https://architect.atabook.org/) ♡ [pt bounds](https://rentry.co/pt-byf) 
+<img src="https://komarev.com/ghpvc/?username=kesocheese&color=9500ff&amp&style=flat-square&label=TAKE+THE+RISK?"> ${\color{#9500ff}\text{—}}$ [rentry](https://rentry.co/dr-ryland) ♤ [atabook](https://architect.atabook.org/) ♡ [pt bounds](https://rentry.co/pt-byf) 
