@@ -7,7 +7,7 @@
 <td>
   
 ${\color{#9500ff}\text{﹕　issac　/　nacker .　　 it its}}$ 
-<br> ${\color{#9500ff}\text{ᴗ　№1 allbetter fan.}}$ <sub> <img src="https://i.postimg.cc/HxqNMWQF/agender-star.png" width="18" height="18" align="justify"> <img src="https://i.postimg.cc/c4Nj4H1C/trans-star.png" width="18" height="18" align="justify"> <img src="https://i.postimg.cc/1tJkBzGn/verian-star.png" width="18" height="18" align="justify">  </sub> </br>
+<br> ${\color{#9500ff}\text{ᴗ　№1 allbetter fan.}}$　<sub> <img src="https://i.postimg.cc/HxqNMWQF/agender-star.png" width="18" height="18" align="justify"> <img src="https://i.postimg.cc/c4Nj4H1C/trans-star.png" width="18" height="18" align="justify"> <img src="https://i.postimg.cc/1tJkBzGn/verian-star.png" width="18" height="18" align="justify">  </sub> </br>
 
 </td>
 </tr>
